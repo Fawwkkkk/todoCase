@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TodoSNP</title>
+    <script src="todo.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="todoapp">
+        <section class="todo__section">
+            <form class="todo__form" id="todoForm">
+                <h1 class="title">todos</h1>
+                <div class="todo__entry">
+                    <button type="button" class="todo__toggle-all" id="toggleAll" aria-label="Toggle all tasks">&#10094;</button>
+                    <input
+                        type="text"
+                        id="todoInput"
+                        class="todo__input"
+                        placeholder="What needs to be done?"
+                        autocomplete="off"
+                        autofocus
+                    >
+                </div>
+            </form>
+
+            <ul class="todo__list" id="todoList"></ul>
+
+            <div class="todo__controls" id="todoControls">
+                <span class="todo__count" id="todoCount">0 items left</span>
+                <div class="todo__filters">
+                    <button type="button" class="filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="filter-btn" data-filter="active">Active</button>
+                    <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+                <button type="button" class="todo__clear-completed" id="clearCompleted">Clear completed</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="todo__footer">
+        <p>Double-click to edit a todo</p>
+        <p>Created by the TodoMVC Team</p>
+        <p>Part of <span>TodoMVC</span></p>
+    </footer>
+</body>
+</html>
